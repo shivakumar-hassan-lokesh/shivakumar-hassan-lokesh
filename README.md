@@ -45,8 +45,6 @@ Away from datasets and algorithms, I enjoy playing cricket, staying active, and 
 
 ---
 
-## Let's Connect
-
+### Let's Connect
 Whether it's an interesting problem, a collaborative project, or a conversation about the future of data and AI, I'm always happy to connect.
-
 📬 Reach out to me at **[shivakumarhsnlokesh@gmail.com](mailto:shivakumarhsnlokesh@gmail.com)**.
