@@ -40,8 +40,8 @@ I'm continuously exploring and building at the intersection of:
 
 ---
 
-### A Bit Beyond Technology
-Away from datasets and algorithms, I enjoy playing cricket, staying active, and exploring new destinations. I believe curiosity and continuous improvement matter just as much outside technology as they do within it.
+### Off the Keyboard
+🏏 Cricket · 🏋️ Staying active · ✈️ Exploring new places
 
 ---
 
