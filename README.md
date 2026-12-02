@@ -28,8 +28,7 @@ What excites me most about this field is the opportunity to connect **mathematic
 
 ---
 
-## What I'm Working Towards
-
+### What I'm Working Towards
 I'm continuously exploring and building at the intersection of:
 
 - Applied Machine Learning & Statistical Modeling
@@ -41,15 +40,8 @@ I'm continuously exploring and building at the intersection of:
 
 ---
 
-## A Bit Beyond Technology
-
+### A Bit Beyond Technology
 Away from datasets and algorithms, I enjoy playing cricket, staying active, and exploring new destinations. I believe curiosity and continuous improvement matter just as much outside technology as they do within it.
-
----
-
-## 🛠️ Technical Skills
-
-<!-- Insert your existing technical skills badges here -->
 
 ---
 
