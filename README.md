@@ -17,8 +17,7 @@
   </a>
 </p>
 
-## About Me
-
+### About Me
 I'm a **Data Science and AI professional** who enjoys finding patterns in complexity, solving challenging problems, and building intelligent systems that make a difference beyond the notebook.
 
 🎓 Currently completing my **MS in Data Analytics Engineering at Northeastern University, Boston**.
