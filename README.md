@@ -2,9 +2,9 @@
 <!-- HEADER -->
 <h1 align="center">Hi, I'm Shivakumar Hassan Lokesh 👋</h1>
 
-<p align="center">
-  <b>Data Science | Machine Learning | Artificial Intelligence</b>
-</p>
+<h3 align="center">
+  Data Science | Machine Learning | Artificial Intelligence
+</h3>
 
 <!-- CONTACT BADGES -->
 <p align="center">
@@ -17,7 +17,7 @@
   </a>
 </p>
 
-### About Me
+## About Me
 
 I'm a **Data Science and AI professional** who enjoys finding patterns in complexity, solving challenging problems, and building intelligent systems that make a difference beyond the notebook.
 
@@ -29,7 +29,9 @@ What excites me most about this field is the opportunity to connect **mathematic
 
 ---
 
-### What I'm Exploring
+## What I'm Working Towards
+
+I'm continuously exploring and building at the intersection of:
 
 - Applied Machine Learning & Statistical Modeling
 - Causal Inference & Experimentation
@@ -40,22 +42,20 @@ What excites me most about this field is the opportunity to connect **mathematic
 
 ---
 
-### Beyond Technology
+## A Bit Beyond Technology
 
-Away from datasets and algorithms, I enjoy playing cricket, staying active, and exploring new destinations.
+Away from datasets and algorithms, I enjoy playing cricket, staying active, and exploring new destinations. I believe curiosity and continuous improvement matter just as much outside technology as they do within it.
 
 ---
 
-### 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
 <!-- Insert your existing technical skills badges here -->
 
 ---
 
-### Let's Connect
+## Let's Connect
 
-Whether it's an interesting problem, a collaborative project, or a conversation about data and AI, I'm always happy to connect.
+Whether it's an interesting problem, a collaborative project, or a conversation about the future of data and AI, I'm always happy to connect.
 
 📬 Reach out to me at **[shivakumarhsnlokesh@gmail.com](mailto:shivakumarhsnlokesh@gmail.com)**.
-
-Thanks for stopping by — feel free to explore my repositories!
