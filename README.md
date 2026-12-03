@@ -34,10 +34,12 @@ What excites me most about this field is the opportunity to connect **machine le
 ### What I'm Working Towards
 I'm continuously exploring and building at the intersection of:
 
-- Applied Machine Learning & Statistical Modeling
-- Causal Inference & Experimentation
+- Statistical Modeling & Advanced Analytics
+- Applied Machine Learning & Predictive Modeling
 - Generative AI & Agentic Systems
-- Reliable and Scalable AI Applications
+- MLOps & Scalable ML Systems
+
+
 
 💼 **Open to full-time opportunities starting January 2027** in Data Science, Machine Learning, and AI Engineering.
 
