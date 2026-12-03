@@ -25,7 +25,7 @@ I'm a **Data Science and AI professional** who enjoys finding patterns in comple
 
 🎓 Currently completing my **MS in Data Analytics Engineering at Northeastern University, Boston**.
 
-My professional journey has taken me across industrial analytics, customer intelligence, and enterprise data science. Most recently, at **Staples Inc.**, I worked on machine learning-driven optimization, demand forecasting, anomaly detection, and conversational AI. Previously, at **E Mech Solutions**, I applied predictive modeling and causal inference to understand customer behavior and improve business decisions.
+My professional journey has taken me across industrial analytics, customer intelligence, and enterprise data science. Most recently, at **Staples Inc.**, I worked on machine learning-driven optimization, demand forecasting, anomaly detection, and conversational AI. My earlier experience involved predictive modeling, statistical analysis, business intelligence, and industrial data analytics.
 
 What excites me most about this field is the opportunity to connect **machine learning, technology, and business thinking.** The goal isn't just to predict what happens next, but to understand why it happens and what we can do about it.
 
