@@ -1,6 +1,9 @@
 
 <!-- HEADER -->
-<h1 align="center">Hi, I'm Shivakumar Hassan Lokesh 👋</h1>
+<h1 align="center">
+  Hi, I'm Shivakumar Hassan Lokesh
+  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" alt="Waving hand"/>
+</h1>
 
 <h3 align="center">
   Data Science | Machine Learning | Artificial Intelligence
