@@ -34,7 +34,7 @@ What excites me most about this field is the opportunity to connect **machine le
 ### What I'm Working Towards
 I'm continuously exploring and building at the intersection of:
 
-- Statistical Modeling & Advanced Analytics
+- Data Science & Statistical Modeling
 - Applied Machine Learning & Predictive Modeling
 - Generative AI & Agentic Systems
 - MLOps & Scalable ML Systems
